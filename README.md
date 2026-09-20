@@ -30,13 +30,35 @@ Or you can bypass installation using `uvx`:
 
 `uvx cyberian`
 
+### Install with npx skills
+
+With Node.js and npm installed, use the [Skills CLI](https://skills.sh/docs/cli)
+from the project where you want to use the skill:
+
+```bash
+# List available skills without installing
+npx skills add contextualizer-ai/cyberian --list
+
+# Install one skill for Claude Code in the current project
+npx skills add contextualizer-ai/cyberian --skill cyberian-control -a claude-code
+```
+
+Use `-a codex` to target Codex instead, or omit `-a` to choose agents.
+Installation is project-scoped by default; add `-g` for a user-wide install
+available across projects.
+
+This installs skill files. To install a Claude plugin and any bundled hooks,
+MCP servers, or plugin commands, use the marketplace instructions below.
+
+The `cyberian` CLI and `agentapi` prerequisites above are still required.
+
 ### Claude Code Skill
 
-A Claude Code skill is available for multi-agent orchestration. See [cyberian-control/README.md](cyberian-control/README.md) for details.
+A Claude Code skill is available for multi-agent orchestration. See [cyberian-control/README.md](skills/cyberian-control/README.md) for details.
 
 To install the skill in Claude Code:
 ```
-/plugin marketplace add cyberian-skills
+/plugin marketplace add contextualizer-ai/cyberian
 ```
 
 ## Quick Start

@@ -36,11 +36,17 @@ uvx cyberian --help
 pip install cyberian[providers]
 ```
 
-2. **Install the skill via Claude Code marketplace:**
+### Install with npx skills
+
+See the [npx installation instructions](../../README.md#install-with-npx-skills)
+to list skills, select `cyberian-control`, and choose project or global scope.
+The CLI prerequisites above still apply.
+
+### Claude Code marketplace
 
 In Claude Code, run:
 ```
-/plugin marketplace add cyberian-skills
+/plugin marketplace add contextualizer-ai/cyberian
 ```
 
 Then browse and install the `cyberian-control` plugin.
@@ -51,7 +57,7 @@ Copy the `cyberian-control` directory to your project's `.claude/skills/` direct
 
 ```bash
 # From the cyberian repository
-cp -r cyberian-control /path/to/your/project/.claude/skills/
+cp -r skills/cyberian-control /path/to/your/project/.claude/skills/
 ```
 
 ## Quick Start
